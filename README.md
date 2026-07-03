@@ -13,7 +13,7 @@ An end-to-end Machine Learning web application designed to evaluate a student's 
 ---
 
 ## 🔗 Live Application Gateways
-* **Production Live URL:** https://student-placement-predictor-app-6rll.onrender.com
+* **Production Live URL:** https://student-placementpredictor.onrender.com
 * **Source Repository:** https://github.com/Avnish2005Singh/Student_Placementpredictor
 
 ---
